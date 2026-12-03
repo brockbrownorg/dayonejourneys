@@ -1,0 +1,28 @@
+# DayOneJourneys — Midwest FPV
+
+> A hobby FPV (first person view) drone flying site by Brock Brown, based in Omaha, Nebraska. Freestyle FPV flights, drone chases, night runs and sunset flights across Nebraska and Kansas, including the Wichita area. All flying is recreational; nothing is sold and no services are offered. Videos are published on the DayOneJourneys YouTube channel.
+
+## About
+
+- Pilot and creator: Brock Brown, Omaha, Nebraska
+- Flying areas: Omaha metro (including Bellevue, Papillion, La Vista and Council Bluffs), eastern Nebraska, Wichita and south central Kansas
+- Flying styles: freestyle, fixed wing and plane chases, motorsports filming at drag strips and motocross tracks, night flights, sunset flights
+- FPV drones and aircraft: Flywoo Firefly 25, GEPRC Vapor D5, GEPRC Vapor D6, BetaFPV Pavo Pro 2, DJI Mini 4 Pro, DJI Avata 2
+- Cameras and FPV equipment: DJI O4 Pro Air Unit, DJI Goggles 3, DJI FPV Remote Controller 3, DJI Pocket 3, GoPro Max, DJI Mic
+
+## Watch
+
+- Midwest FPV playlist on YouTube: https://www.youtube.com/playlist?list=PLeKveqPlNwlx55bL2xXxNyo45-0fqsVfR
+- YouTube channel: https://www.youtube.com/@DayOneJourneys
+- Instagram: https://www.instagram.com/brockbrownorg
+
+## Site
+
+- Home: https://dayonejourneys.com/
+
+## Pages
+
+- Cinematic FPV Flying: https://dayonejourneys.com/cinematic.html — planned lines, golden hour technique, DJI O4 Pro and GoPro Max recording, Gyroflow stabilization
+- FPV Drone Maintenance: https://dayonejourneys.com/maintenance.html — prop, motor and frame checks, LiPo charging and storage care, after crash checklist
+- Recreational Drone Rules: https://dayonejourneys.com/rules.html — the recreational exception, TRUST test, FAA registration, Remote ID, LAANC, 400 feet, visual line of sight for FPV
+- More FPV Videos: https://dayonejourneys.com/videos.html — the full Midwest FPV playlist player and the next stretch of flights beyond the home page dozen

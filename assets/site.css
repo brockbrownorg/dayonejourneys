@@ -52,7 +52,7 @@
    blue #2C5FA3, gold #E8A33D). No page carries its own styles. */
 
 main{padding-bottom:64px}
-section.block{padding:52px 0 8px}
+section.block{padding-top:52px;padding-bottom:8px}
 section.block.tight{padding-top:10px}
 .kicker{font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin-bottom:10px}
 .lede{color:var(--muted);max-width:680px;font-size:1.05rem}

@@ -26,3 +26,9 @@
 - FPV Drone Maintenance: https://dayonejourneys.com/maintenance.html — prop, motor and frame checks, LiPo charging and storage care, after crash checklist
 - Recreational Drone Rules: https://dayonejourneys.com/rules.html — the recreational exception, TRUST test, FAA registration, Remote ID, LAANC, 400 feet, visual line of sight for FPV
 - More FPV Videos: https://dayonejourneys.com/videos.html — the full Midwest FPV playlist player and the next stretch of flights beyond the home page dozen
+
+## More from DayOneJourneys and Brock Brown
+
+- DayLink: https://getdaylink.com/ — DayLink, his app that puts an FPV simulator inside DJI Goggles 3
+- Brock Brown: https://brockbrown.org/ — his writing on knowledge management, faith, and flight
+- FPV by Brock Brown: https://fpv.brockbrown.org/ — his FPV guides and films

@@ -22,15 +22,49 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "WebPage",
-  "name": "FPV Drone Maintenance and LiPo Battery Care | DayOneJourneys",
-  "url": "https://dayonejourneys.com/maintenance.html",
-  "description": "FPV drone maintenance and LiPo battery care for a working fleet: prop, motor and frame checks, battery charging and storage, and the after crash checklist for Flywoo, GEPRC and BetaFPV freestyle quads and DJI drones.",
-  "isPartOf": {
-    "@type": "WebSite",
-    "name": "DayOneJourneys",
-    "url": "https://dayonejourneys.com/"
-  }
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "name": "FPV Drone Maintenance and LiPo Battery Care | DayOneJourneys",
+      "url": "https://dayonejourneys.com/maintenance.html",
+      "description": "FPV drone maintenance and LiPo battery care for a working fleet: prop, motor and frame checks, battery charging and storage, and the after crash checklist for Flywoo, GEPRC and BetaFPV freestyle quads and DJI drones.",
+      "isPartOf": {
+        "@id": "https://dayonejourneys.com/#website"
+      }
+    },
+    {
+      "@type": "Article",
+      "headline": "Drone Maintenance",
+      "description": "FPV drone maintenance and LiPo battery care for a working fleet: prop, motor and frame checks, battery charging and storage, and the after crash checklist for Flywoo, GEPRC and BetaFPV freestyle quads and DJI drones.",
+      "author": {
+        "@id": "https://dayonejourneys.com/#brock-brown"
+      },
+      "publisher": {
+        "@id": "https://dayonejourneys.com/#brock-brown"
+      },
+      "mainEntityOfPage": "https://dayonejourneys.com/maintenance.html",
+      "isPartOf": {
+        "@id": "https://dayonejourneys.com/#website"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://dayonejourneys.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Maintenance",
+          "item": "https://dayonejourneys.com/maintenance.html"
+        }
+      ]
+    }
+  ]
 }
 </script>
 <link rel="stylesheet" href="assets/site.css?v=8">

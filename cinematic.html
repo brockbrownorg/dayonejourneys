@@ -22,15 +22,49 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "WebPage",
-  "name": "Cinematic FPV Flying | Smooth Drone Footage | DayOneJourneys",
-  "url": "https://dayonejourneys.com/cinematic.html",
-  "description": "Cinematic FPV flying explained: planned flight lines, golden hour light, smooth drone cinematography over Omaha, Nebraska and the Kansas plains, DJI O4 Pro and GoPro Max recording, and Gyroflow stabilization for film quality FPV drone footage.",
-  "isPartOf": {
-    "@type": "WebSite",
-    "name": "DayOneJourneys",
-    "url": "https://dayonejourneys.com/"
-  }
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "name": "Cinematic FPV Flying | Smooth Drone Footage | DayOneJourneys",
+      "url": "https://dayonejourneys.com/cinematic.html",
+      "description": "Cinematic FPV flying explained: planned flight lines, golden hour light, smooth drone cinematography over Omaha, Nebraska and the Kansas plains, DJI O4 Pro and GoPro Max recording, and Gyroflow stabilization for film quality FPV drone footage.",
+      "isPartOf": {
+        "@id": "https://dayonejourneys.com/#website"
+      }
+    },
+    {
+      "@type": "Article",
+      "headline": "Cinematic FPV Flying",
+      "description": "Cinematic FPV flying explained: planned flight lines, golden hour light, smooth drone cinematography over Omaha, Nebraska and the Kansas plains, DJI O4 Pro and GoPro Max recording, and Gyroflow stabilization for film quality FPV drone footage.",
+      "author": {
+        "@id": "https://dayonejourneys.com/#brock-brown"
+      },
+      "publisher": {
+        "@id": "https://dayonejourneys.com/#brock-brown"
+      },
+      "mainEntityOfPage": "https://dayonejourneys.com/cinematic.html",
+      "isPartOf": {
+        "@id": "https://dayonejourneys.com/#website"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://dayonejourneys.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Cinematic",
+          "item": "https://dayonejourneys.com/cinematic.html"
+        }
+      ]
+    }
+  ]
 }
 </script>
 <link rel="stylesheet" href="assets/site.css?v=8">
